@@ -1,6 +1,8 @@
 package Biblioteca;
 
 import java.util.Scanner;
+import java.time.LocalDate;
+
 
 public class Main {
 public static void main(String[] args) {
@@ -44,7 +46,7 @@ public static void main(String[] args) {
     System.out.println("\n✅ Empréstimo realizado com sucesso!");
     System.out.println("📖 Livro: " + livro.getTitulo());
     System.out.println("👤 Cliente: " + nome);
-    System.out.println("📅 Data de Empréstimo: " + java.time.LocalDate.now());
+    System.out.println("📅 Data de Empréstimo: " + LocalDate.now());
     }
         scanner.close();
     }
